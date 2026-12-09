@@ -2,8 +2,7 @@
 
 Plataforma web para que los estudiantes de la Facultad de Ingeniería compartan recursos (PDF, imágenes y enlaces) por carrera y materia, los valoren y sigan a sus compañeros favoritos.
 
-**Stack:** React 18 + Vite + TypeScript + Tailwind CSS + React Router 6 + lucide-react. Sin backend todavía: datos mock en `src/mocks/` detrás de una capa de servicios en `src/services/`.
-
+**Stack:** React 18 + Vite + TypeScript + Tailwind CSS + React Router 6 + lucide-react.
 ## Instalar y ejecutar
 
 Requisitos: Node.js 18 o superior (probado con Node 22).
